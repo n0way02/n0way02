@@ -86,10 +86,10 @@ Computer Science student from Brazil focused on **backend engineering**, **autom
 
 ### 📜 Certifications
 
-- **Data Modeling** — Alura *(May 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/degree-modelagem-dados-800115/certificate?lang=en)
-- **Learn Java with Object Oriented Programming** — Alura *(May 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/degree-java-568827/certificate?lang=en)
-- **Go: Object Oriented** — Alura *(May 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/course/go-lang-oo/certificate?lang=en)
-- **React: Developing in React Router with JavaScript** — Alura *(April 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/course/React-desenvolvendo-react-router-javaScript/certificate?lang=en)
+- **Data Modeling** - Alura *(May 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/degree-modelagem-dados-800115/certificate?lang=en)
+- **Learn Java with Object Oriented Programming** - Alura *(May 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/degree-java-568827/certificate?lang=en)
+- **Go: Object Oriented** - Alura *(May 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/course/go-lang-oo/certificate?lang=en)
+- **React: Developing in React Router with JavaScript** - Alura *(April 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/course/React-desenvolvendo-react-router-javaScript/certificate?lang=en)
 - 👉 [View all certificates on my portfolio](https://vinicius-portifolio.discloud.dev/#certificates)
 
 ---
