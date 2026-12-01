@@ -2,7 +2,7 @@
 
 # Hi, I'm Vinícius Lima 👋
 
-**Full Stack Developer · Computer Science Student · Backend & Tooling Enthusiast**
+**Full Stack Developer · Backend Engineer · Automation & Tooling**
 
 <p>
   <a href="https://vinicius-portifolio.discloud.dev/">
@@ -22,7 +22,7 @@
 
 ### 🧑‍💻 About Me
 
-Computer Science student from Brazil focused on **backend engineering**, **automation tooling**, and **full-stack web development**. I build desktop plugins in **C#**, high-performance bots and services in **Go** and **Python**, and modern web interfaces with **React** and **TypeScript**.
+Software developer from Brazil focused on **backend engineering**, **automation tooling**, and **full-stack web development**. I build desktop plugins in **C#**, high-performance bots and services in **Go** and **Python**, and modern web interfaces with **React** and **TypeScript**.
 
 - 🛠️ Currently maintaining a suite of **FFXIV Dalamud plugins** in C# ([DalamudPlugins](https://github.com/n0way02/DalamudPlugins))
 - 🌱 Deepening my skills in **backend architecture**, **C# / .NET**, **Go**, and **Java**
