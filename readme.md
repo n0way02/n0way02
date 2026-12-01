@@ -5,8 +5,8 @@
 **Full Stack Developer · Computer Science Student · Backend & Tooling Enthusiast**
 
 <p>
-  <a href="https://vinicius-portifolio.online/">
-    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://vinicius-portifolio.discloud.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-272D77?style=for-the-badge&logo=vercel&logoColor=FEFCFF" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/vin%C3%ADcius-de-lima-barbosa-18b74a210/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -68,7 +68,7 @@ Computer Science student from Brazil focused on **backend engineering**, **autom
 | **FFXIV Store** | Full-stack sales platform for FFXIV services combining a React storefront with an automated Discord bot. | `React` · `Python` | [Repo](https://github.com/n0way02/ffxivstore) · [Demo](https://site-vendas-ffxiv-git-master-vinicius-projects-75ca492b.vercel.app/) |
 | **FF Logs & OwO-PF Bots** | Discord bots that fetch FF Logs player analytics and scrape Party Finder raid listings into rich embeds. | `Go` | [FF Logs](https://github.com/n0way02/fflogs-bot) · [OwO-PF](https://github.com/n0way02/OwO-PF) |
 | **SND Fate Farming** | Multi-zone FATE farming automation script with instance switching, retainer handling, and smart prioritization. | `Lua` | [Repo](https://github.com/n0way02/snd-fate-farming) |
-| **Personal Portfolio** | Personal website showcasing projects, skills, and certifications. | `TypeScript` · `React` | [Repo](https://github.com/n0way02/portifolio) · [Live](https://vinicius-portifolio.online/) |
+| **Personal Portfolio** | Personal website showcasing projects, skills, and certifications. | `TypeScript` · `React` | [Repo](https://github.com/n0way02/portifolio) · [Live](https://vinicius-portifolio.discloud.dev/) |
 
 ---
 
@@ -90,10 +90,10 @@ Computer Science student from Brazil focused on **backend engineering**, **autom
 - **Learn Java with Object Oriented Programming** — Alura *(May 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/degree-java-568827/certificate?lang=en)
 - **Go: Object Oriented** — Alura *(May 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/course/go-lang-oo/certificate?lang=en)
 - **React: Developing in React Router with JavaScript** — Alura *(April 2025)* · [Certificate](https://cursos.alura.com.br/user/vinilimab/course/React-desenvolvendo-react-router-javaScript/certificate?lang=en)
-- 👉 [View all certificates on my portfolio](https://portifolio-7tml-pbxxim0n4-vinicius-projects-75ca492b.vercel.app/#certificates)
+- 👉 [View all certificates on my portfolio](https://vinicius-portifolio.discloud.dev/#certificates)
 
 ---
 
 <div align="center">
-  <sub>Thanks for visiting! Feel free to reach out on <a href="https://www.linkedin.com/in/vin%C3%ADcius-de-lima-barbosa-18b74a210/">LinkedIn</a> or check out my <a href="https://vinicius-portifolio.online/">Portfolio</a>.</sub>
+  <sub>Thanks for visiting! Feel free to reach out on <a href="https://www.linkedin.com/in/vin%C3%ADcius-de-lima-barbosa-18b74a210/">LinkedIn</a> or check out my <a href="https://vinicius-portifolio.discloud.dev/">Portfolio</a>.</sub>
 </div>
